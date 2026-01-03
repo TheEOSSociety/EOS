@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | EOS Society</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Page Specific Styles */
+        .page-header {
+            background: linear-gradient(rgba(10, 14, 20, 0.9), rgba(10, 14, 20, 0.8)), url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 8rem 0 4rem;
+            text-align: center;
+        }
+        .mission-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+        .ethos-item {
+            border-left: 3px solid var(--primary-gold);
+            padding-left: 1.5rem;
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><span class="logo-gold">EOS</span> Society</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="debates.html">Debates & Simulations</a></li>
+                <li><a href="publications.html">Vista & Publications</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="#contact" class="btn-primary">Join Us</a></li>
+            </ul>
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Our Story & Ethos</h1>
+            <p class="hero-subtitle">Restoring intellectual seriousness within student spaces.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Origin</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-text" style="max-width: 800px; margin: 0 auto; text-align: center;">
+                [cite_start]<p><strong>EOS (Euphoria of Students)</strong> is a registered foundation and student-led intellectual institution established on <strong>23rd September 2023</strong> by Sarvajeet Shukla and students of the Department of Political Science at the University of Lucknow[cite: 3, 32].</p>
+                <p>It was conceived as a response to the growing dilution of academic discourse. [cite_start]We exist to restore intellectual seriousness, encourage principled disagreement, and cultivate critical, research-oriented thinking among students[cite: 70, 71].</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-darker">
+        <div class="container">
+            <div class="mission-grid">
+                <div>
+                    <h3><i class="fas fa-brain text-gold"></i> Our Philosophy</h3>
+                    <p>EOS operates on the belief that <strong>disagreement is not disorder</strong>. [cite_start]When disciplined by reason and ethics, dissent becomes a method of knowledge production[cite: 73]. [cite_start]We promote critical inquiry over passive acceptance and institutions over individuals[cite: 75, 77].</p>
+                </div>
+                <div>
+                    <h3><i class="fas fa-bullseye text-gold"></i> Our Mission</h3>
+                    <ul style="list-style: none; margin-top: 1rem;">
+                        [cite_start]<li style="margin-bottom: 10px;"><i class="fas fa-check text-gold"></i> To institutionalize reasoned debate and reflective dialogue[cite: 89].</li>
+                        [cite_start]<li style="margin-bottom: 10px;"><i class="fas fa-check text-gold"></i> To encourage interdisciplinary academic engagement[cite: 90].</li>
+                        [cite_start]<li style="margin-bottom: 10px;"><i class="fas fa-check text-gold"></i> To build an enduring intellectual culture beyond events[cite: 92].</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Institutional Ethos</h2>
+                <div class="divider"></div>
+                <p>EOS is not built for immediacy. [cite_start]It is built for relevance over time[cite: 98].</p>
+            </div>
+            <div class="mission-grid">
+                <div class="ethos-item">
+                    <h4>Intellectual Integrity</h4>
+                    [cite_start]<p>We prioritize argument coherence and procedural discipline over spectacle[cite: 68].</p>
+                </div>
+                <div class="ethos-item">
+                    <h4>Academic Rigor</h4>
+                    [cite_start]<p>Our debates and publications undergo strict review processes to ensure high scholarly standards[cite: 19].</p>
+                </div>
+                <div class="ethos-item">
+                    <h4>Democratic Structure</h4>
+                    [cite_start]<p>EOS operates under a democratic structure with elections held every 6 months, ensuring fresh leadership and transparency[cite: 53, 54].</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>EOS Society</h3>
+                <p>Let Thoughts Come Out.</p>
+            </div>
+            </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 EOS Society. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        hamburger.addEventListener('click', () => { navLinks.classList.toggle('active'); });
+    </script>
+</body>
+</html>
